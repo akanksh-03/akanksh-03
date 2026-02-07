@@ -36,15 +36,6 @@ I'm an enthusiastic learner on a journey into computer science and artificial in
 - ✅ Establish coding best practices
 - ✅ Explore AI/ML applications
 
-## 📚 Projects & Work
-
-Here are some of the projects and assignments I'm working on:
-
-- [DSA Practice](https://github.com/akanksh-03/dsa-practice) - Data Structures & Algorithms implementations in C++
-- [Python Projects](https://github.com/akanksh-03/python-projects) - Python learning projects and scripts
-- [College Assignments](https://github.com/akanksh-03/college-assignments) - Course work and lab assignments
-- [Competitive Programming](https://github.com/akanksh-03/competitive-programming) - Problem-solving and coding challenges
-
 ## 💡 What Excites Me
 
 - 🤖 Artificial Intelligence and Machine Learning
