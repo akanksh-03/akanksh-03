@@ -1,81 +1,98 @@
-# Hi there, I'm Akanksh! 👋
+# Hi, I'm Akanksh G Punnuri 👋
 
-Welcome to my GitHub profile! I'm a Computer Science & Artificial Intelligence student at **KLE Technological University**, passionate about coding and exploring the intersection of AI and software development.
+I am a Computer Science student specializing in Artificial Intelligence.
 
-## 🚀 About Me
+I am currently building strong foundations in **C programming, Data Structures, Python, Mathematics, AI/ML, Robotics, and Quantum Computing**.
 
-I'm an enthusiastic learner on a journey into computer science and artificial intelligence. I'm building a strong foundation in programming fundamentals while exploring the exciting world of AI and machine learning. I believe in hands-on learning, solving real-world problems, and contributing to the tech community.
-
-## 🎓 Current Focus
-
-- 📚 **Core CS Fundamentals**: Data Structures, Algorithms, and OOPS
-- 🤖 **AI & ML Exploration**: Understanding the basics of machine learning and AI
-- 💻 **Programming**: Developing strong coding skills and best practices
-- 🔧 **Problem-Solving**: Competitive programming and algorithmic challenges
-
-## 🛠️ Tech Stack
-
-### Languages
-- **C** - Core programming fundamentals
-- **C++** - Object-Oriented Programming & Competitive Programming
-- **Python** - Data structures, algorithms, and AI/ML applications
-
-### Tools & Platforms
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- Linux/Terminal
-
-## 🎯 Goals & Aspirations
-
-- ✅ Master C, C++, and Python
-- ✅ Build strong problem-solving skills
-- ✅ Understand Data Structures & Algorithms deeply
-- ✅ Create meaningful and impactful projects
-- ✅ Contribute to open-source communities
-- ✅ Establish coding best practices
-- ✅ Explore AI/ML applications
-
-## 💡 What Excites Me
-
-- 🤖 Artificial Intelligence and Machine Learning
-- 🧠 Algorithms and Problem-Solving
-- 💻 Building applications from scratch
-- 📊 Data analysis and visualization
-- 🌐 Full-stack development possibilities
-
-## 📖 Learning Resources
-
-- Online coding platforms (LeetCode, HackerRank, CodeChef)
-- University coursework and labs
-- Documentation and tutorials
-- Open-source projects and repositories
-
-## 📫 Let's Connect!
-
-I'd love to connect with fellow developers, learners, and AI enthusiasts!
-
-- 📧 Email: [akankshgpunnuri@gmail.com](mailto:akankshgpunnuri@gmail.com)
-- 💼 LinkedIn: [Akanksh Punnuri](https://www.linkedin.com/in/akanksh-punnuri-97a6b5381)
-- 🏫 University: KLE Technological University, Hubli
-- 📍 From: Mudalagi, Karnataka
-
-## 🎨 Fun Facts
-
-- 🎮 Love problem-solving and competitive programming
-- ☕ Fueled by curiosity, coffee, and coding sessions
-- 🌍 From Mudalagi, currently studying in Hubli, Karnataka
-- 📖 Passionate about AI and its real-world applications
-- 🚀 Dream: Build AI solutions that solve real-world problems
+I am still learning and improving step by step. My main focus is to become strong in problem solving, coding logic, mathematics, and real-world project building.
 
 ---
 
-### 💬 Let's Collaborate!
+## About Me
 
-I'm always eager to learn from others, collaborate on projects, and discuss ideas. Feel free to reach out if you want to:
-- Work on projects together
-- Share resources or tips
-- Discuss CS and AI concepts
-- Connect over coding challenges
+* Computer Science student interested in AI and real-world problem solving
+* Learning C programming and Data Structures seriously
+* Practicing problem solving to improve logic and coding skills
+* Learning Python for AI/ML
+* Building foundations in Linear Algebra, Probability, Statistics, and Calculus
+* Interested in Quantum Physics and Quantum Computing
+* Exploring robotics, ESP32, sensors, motors, and IoT-based systems
+* Working step by step to build a strong technical profile
 
-**Thanks for visiting! Let's build something amazing! 🚀✨**
+---
+
+## Current Learning Focus
+
+### Programming and Problem Solving
+
+* C Programming
+* Data Structures
+* Algorithms
+* Time Complexity
+* Problem Solving
+* Git and GitHub
+
+### AI / ML Foundation
+
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Probability and Statistics
+* Linear Algebra
+* Machine Learning basics
+
+### Robotics and Embedded Systems
+
+* ESP32
+* Arduino IDE
+* Sensors
+* BO Motors
+* Servo Motors
+* L298N Motor Driver
+* IoT and M2M Communication
+
+### Mathematics and Future Interests
+
+* Linear Algebra
+* Probability and Statistics
+* Calculus
+* Quantum Physics
+* Quantum Computing
+* Deep Learning
+
+---
+
+## My Learning Roadmap
+
+1. Master C programming
+2. Master Data Structures and Algorithms
+3. Improve problem-solving through practice
+4. Build strong Python skills
+5. Learn NumPy, Pandas, and Matplotlib
+6. Learn Machine Learning basics
+7. Build AI/ML projects
+8. Learn Deep Learning
+9. Explore Quantum Computing and Qiskit
+
+---
+
+## Goal
+
+My goal is to become a strong engineer who can think clearly, solve problems, and build useful real-world projects.
+
+I want to improve step by step in coding, mathematics, AI/ML, robotics, and quantum computing.
+
+---
+
+## Connect With Me
+
+* GitHub: [@akankshgpunnuri](https://github.com/akankshgpunnuri)
+* LinkedIn: www.linkedin.com/in/akanksh-punnuri-97a6b5381
+* Email: [akankshgpunnuri@gmail.com](mailto:akankshgpunnuri@gmail.com)
+
+---
+
+## Quote I Follow
+
+> Learn deeply. Build practically. Improve consistently.
