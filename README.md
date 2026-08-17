@@ -1,4 +1,4 @@
-# Hi, I'm Akanksh G Punnuri 👋
+# Hi, I'm Akanksh G Punnuri 
 
 I am a Computer Science student specializing in Artificial Intelligence.
 
