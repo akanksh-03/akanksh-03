@@ -80,6 +80,5 @@ I want to improve step by step in coding, mathematics, AI/ML and quantum computi
 
 ---
 
-## Quote I Follow
 
 > Learn deeply. Build practically. Improve consistently.
