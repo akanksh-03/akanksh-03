@@ -15,8 +15,7 @@ I am still learning and improving step by step. My main focus is to become stron
 * Practicing problem solving to improve logic and coding skills
 * Learning Python for AI/ML
 * Building foundations in Linear Algebra, Probability, Statistics, and Calculus
-* Interested in Quantum Physics and Quantum Computing
-
+* Interested in Meachine Learning
 ---
 
 ## Current Learning Focus
