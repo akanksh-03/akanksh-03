@@ -35,6 +35,7 @@ I am still learning and improving step by step. My main focus is to become stron
 * Matplotlib
 * Probability and Statistics
 * Linear Algebra
+* calculas
 * Machine Learning basics
 
   
@@ -43,8 +44,7 @@ I am still learning and improving step by step. My main focus is to become stron
 * Linear Algebra
 * Probability and Statistics
 * Calculus
-* Quantum Physics
-* Quantum Computing
+* Meachine Learning
 * Deep Learning
 
 ---
@@ -59,7 +59,6 @@ I am still learning and improving step by step. My main focus is to become stron
 6. Learn Machine Learning basics
 7. Build AI/ML projects
 8. Learn Deep Learning
-9. Explore Quantum Computing and Qiskit
 
 ---
 
@@ -67,7 +66,7 @@ I am still learning and improving step by step. My main focus is to become stron
 
 My goal is to become a strong engineer who can think clearly, solve problems, and build useful real-world projects.
 
-I want to improve step by step in coding, mathematics, AI/ML and quantum computing.
+I want to improve step by step in coding, DSA, mathematics, AI/ML.
 
 ---
 
